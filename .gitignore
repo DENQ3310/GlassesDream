@@ -1,0 +1,25 @@
+# ESP-IDF build output
+build/
+sdkconfig.defaults
+
+# CMake + Ninja cache
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+*.cmake.user
+
+# ESP-IDF managed components (if used)
+managed_components/
+dependencies.lock
+
+# VSCode / Espressif-IDE / Eclipse metadata
+.vscode/
+.idea/
+*.code-workspace
+.project
+.cproject
+.settings/
+
+# OS junk
+.DS_Store
+Thumbs.db
